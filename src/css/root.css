@@ -1,0 +1,14 @@
+:root{
+    /* Cores */
+    --white: #ffffff;
+    --black: #000000;
+    --emphasis: #07bcbc;
+    --background: radial-gradient(#010d20, #000000);
+    --button: #057d19;
+
+    /* Tipografia */
+    --title: "Montserrat", sans-serif;
+    --text: "Inter", sans-serif;
+    --sub-title: "Roboto", sans-serif;
+    --text-button: "League Spartan", sans-serif;
+}

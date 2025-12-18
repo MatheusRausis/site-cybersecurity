@@ -1,0 +1,416 @@
+@charset "UTF-8";
+@import url("root.css");
+
+*{
+    padding: 0;
+    margin: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+.capa{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(../img/Vírus\ -\ Proz.png);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.capa h1{
+    font-family: var(--title);
+    font-size: 48px;
+    color: var(--white);
+    font-weight: normal;
+    width: 36%;
+    margin-left: 4.5vw;
+}
+
+.capa h1 span{
+    color: var(--emphasis);
+}
+
+.capa p{
+    color: var(--white);
+    font-family: var(--text);
+    font-size: 18.5px;
+    width: 30%;
+    text-align: justify;
+    margin-left: 4.5vw;
+}
+
+/* Títulos das Sections */
+
+.titulo-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 7vh;
+}
+
+.titulo-section h1{
+    text-align: center;
+    color: var(--white);
+    font-size: 64px;
+    font-family: var(--title);
+    font-weight: normal;
+}
+
+.titulo-section::before{
+    content: " ";
+    display: block;
+    width: 25vw;
+    height: 2px;
+    background-color: #f5f5f5;
+    margin-right: 2vw;
+    box-shadow: 0 10px 20px #aaaaaa;
+}
+
+.titulo-section::after{
+    content: " ";
+    display: block;
+    width: 25vw;
+    height: 2px;
+    background-color: #f5f5f5;
+    margin-left: 2vw;
+    box-shadow: 0 10px 20px #aaaaaa;
+}
+
+.title-section{
+    text-align: center;
+    color: black;
+    font-size: 32px;
+    font-family: var(--title);
+    font-weight: normal;
+    margin-bottom: 5vh;
+}
+
+/* Section Métodos de Invasão */
+
+.hacking-methods{
+    background: var(--background);
+    padding-bottom: 10vh;
+}
+
+.hacking-methods .container-card-carrossel{
+    padding: 0 auto;
+    text-align: center;
+    color: #f5f5f5;
+}
+
+.hacking-methods .cards-carrossel {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    transition: 0.5s ease-in-out;
+    margin-bottom: 4.5vh;
+}
+
+.hacking-methods .card{
+    background-color: var(--white);
+    border: 1px solid #ccc;
+    padding: 3vh 0;
+    height: 32vh;
+    width: 25vw;
+    transition: transform 0.3s ease;
+    border-radius: 12px;
+    box-shadow: 4px 4px 12px #aaaaaa;
+    margin: 0 3vw;
+    text-align: center;
+}
+
+.hacking-methods .card:hover {
+    transform: scale(1.15);
+}
+
+.hacking-methods .card h3{
+    font-family: var(--sub-title);
+    font-size: 24px;
+    color: black;
+}
+
+.hacking-methods .card p span{
+    color: var(--emphasis);
+}
+
+.hacking-methods .card p {
+    font-size: 16px;
+    font-family: var(--text);
+    font-weight: bold;
+    color: black;
+    margin: 2vh auto;
+    width: 80%;
+}
+
+.hacking-methods .saiba-mais{
+    background-color: transparent;
+    border: 2px solid var(--emphasis);
+    border-radius: 12px;
+    cursor: pointer;
+    padding: 1.5vh;
+    font-family: var(--text-button);
+    margin-top: auto;
+}
+
+.hacking-methods .on{
+    display: flex;
+}
+
+.hacking-methods .button-carrossel{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    width: 13vw;
+}
+
+.hacking-methods .button-carrossel button{
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+.hacking-methods .button-carrossel .select{
+    background-color: var(--emphasis);
+    border: 0.3vh solid #f5f5f5;
+}
+
+/* Section Ferramentas dos Hackers */
+.hacking-tools{
+    background: var(--white);
+    margin-top: 5vh;
+    height: 55vh;
+}
+
+.hacking-tools .grid-buttons{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 85%;
+    gap: 75px;
+    margin: 0 auto;
+}
+
+.hacking-tools .grid-buttons .tool{
+    background: var(--white);
+    padding: 2vh;
+    border-radius: 10px;
+    font-family: var(--text-button);
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: border-radius 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: inset 0 -3em 3em rgba(0,0,0,0.1),
+                0 0  0 2px rgb(190, 190, 190),
+                0.3em 0.3em 1em rgba(0,0,0,0.3);
+}
+
+.hacking-tools .grid-buttons .tool:hover{
+    transform: scale(1.15);
+}
+
+.popup-tool{
+    display: none;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-tool .content-tool{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background: var(--white);
+    width: 35vw;
+    height: 80vh;
+    text-align: left;
+    color: var(--text);
+}
+
+.popup-tool .content-tool .information{
+    margin: 0 auto;
+    margin-top: 1.5vh;
+    width: 80%;
+}
+
+.popup-tool .content-tool .information h2{
+    text-align: center;
+    font-family: var(--sub-title);
+    font-size: 36px;
+    margin-bottom: 1.5vh;
+}
+
+.popup-tool .content-tool .information span{
+    font-size: 16px;
+    color: var(--emphasis);
+    font-weight: 700;
+    font-family: var(--text-button);
+}
+
+.popup-tool .content-tool .information p{
+    font-size: 16px;
+    font-family: var(--text);
+    margin-top: 1vh;
+    margin-bottom: 1vh;
+}
+
+.close{
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--white);
+}
+
+/* Section de Proteção */
+
+.defense-system{
+    background: var(--background);
+    padding: 3vh 0;
+    padding-top: 5vh;
+}
+
+.defense-system .cards{
+    width: 70%;
+    height: 50vh;
+    border-radius: 4px;
+    display: flex;
+    margin: 0 auto;
+    gap: 5px;
+    padding: 2vh;
+}
+
+.defense-system .cards p {
+  height: 100%;
+  flex: 1;
+  overflow: hidden;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all .5s;
+  border: 1px solid var(--white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.defense-system .cards p:hover {
+  flex: 4;
+  justify-content: flex-start;
+  flex-direction: column;
+}
+
+.defense-system .cards p .title-card {
+  min-width: 14em;
+  padding: .5em;
+  text-align: center;
+  transform: rotate(-90deg);
+  transition: all .5s;
+  text-transform: uppercase;
+  color: var(--white);
+  letter-spacing: .1em;
+  font-family: var(--text-button);
+}
+
+.defense-system .cards p:hover .title-card {
+  transform: rotate(0);
+  margin-top: 1.5vh;
+}
+
+.defense-system .cards p .text{
+    display: none;
+}
+
+.defense-system .cards p:hover .text{
+    display: flex;
+    color: var(--white);
+    width: 80%;
+    margin-top: 1.5vh;
+    font-family: var(--text);
+}
+
+/* Seção do Caso Real */
+.real-case{
+    margin-top: 5vh;
+    padding-bottom: 5vh;
+}
+
+.real-case .case{
+    display: flex;
+    margin: 0 auto;
+    width: 85%;
+}
+
+.real-case .case .text{
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    align-content: flex-start;
+}
+
+.real-case .case .text h3{
+    font-family: var(--sub-title);
+    font-size: 27px;
+    margin-bottom: 4vh;
+    margin-top: 3vh;
+}
+
+.real-case .case .text p{
+    width: 95%;
+    font-family: var(--text);
+    font-size: 18px;
+    margin-bottom: 1vh;
+    margin-top: 1vh;
+    text-align: justify;
+}
+
+.real-case .case .image{
+    width: 45%;
+}
+
+.real-case .case .image img{
+    width: 100%;
+}
+
+@media (max-width: 1500px){
+    .hacking-methods .card{
+        height: 38vh;
+        width: 27vw;
+    }
+
+    .hacking-tools{
+        height: 65vh;
+    }
+    
+    .popup-tool .content-tool{
+        width: 60vw;
+        height: 95vh;
+    }
+
+    .titulo-section h1{
+        font-size: 56px;
+        font-family: var(--title);
+        font-weight: normal;
+    }
+
+    .real-case .case .text p{
+        font-size: 16px;
+    }
+
+    .real-case .case .text{
+        width: 50%;
+    }
+
+    .real-case .case .image{
+        width: 50%;
+    }
+}

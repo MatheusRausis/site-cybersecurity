@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cibersegurança</title>
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="shortcut icon" href="src/img/cyber-security.png" type="image/x-icon">
+</head>
+<body>
+    <section class="capa">
+        <h1>Como <span>Hackers</span> Invadem <span>Sistemas</span></h1>
+        <p>Descubra quais são as técnicas mais utilizadas em ataques digitais e entenda como os hackers exploram falhas em sistemas. Um conteúdo essencial para aprender a se proteger no mundo digital.</p>
+    </section>
+
+    <section class="hacking-methods" id="produto">
+        <div class="container-card-carrossel">
+            <div class="titulo-section">
+                <h1>Métodos de Invasão</h1>
+            </div>
+
+            <div>
+                <div class="cards-carrossel on">
+                    <div class="card">
+                        <h3>Scanning</h3>
+                        <p><span>O que é:</span> Técnica usada para mapear sistemas, portas abertas e serviços ativos.</p>
+                        <p><span>Exemplo:</span> Um atacante usa um scanner para descobrir que um servidor possui a porta 22 (SSH) aberta.</p>
+                        <button class="saiba-mais" onclick="openLink('https://ibsec.com.br/10-tipos-mais-relevantes-de-ataques-cyber-com-orientacoes-para-ciberseguranca/?utm_source=chatgpt.com')">Saiba Mais</button>
+                    </div>
+                    <div class="card">
+                        <h3>SQL Injection</h3>
+                        <p><span>O que é:</span> Inserção de comandos SQL maliciosos em campos de formulário.</p>
+                        <p><span>Exemplo:</span> Digitar ' OR '1'='1 em um campo de login para acessar o sistema sem senha.</p>
+                        <button class="saiba-mais" onclick="openLink('https://ibsec.com.br/10-tipos-mais-relevantes-de-ataques-cyber-com-orientacoes-para-ciberseguranca/?utm_source=chatgpt.com')">Saiba Mais</button>
+                    </div>
+                    <div class="card">
+                        <h3>XSS (Cross-Site Scripting)</h3>
+                        <p><span>O que é:</span> Injeção de scripts maliciosos em páginas web.</p>
+                        <p><span>Exemplo:</span> Um script roubando cookies de sessão de usuários.</p>
+                        <button class="saiba-mais" onclick="openLink('https://ibsec.com.br/10-tipos-mais-relevantes-de-ataques-cyber-com-orientacoes-para-ciberseguranca/?utm_source=chatgpt.com')">Saiba Mais</button>
+                    </div>
+                </div>
+
+                <div class="cards-carrossel">
+                    <div class="card">
+                        <h3>Engenharia Social</h3>
+                        <p><span>O que é:</span> Manipulação psicológica para enganar usuários.</p>
+                        <p><span>Exemplo:</span> Fingir ser um funcionário do suporte pedindo a senha.</p>
+                        <button class="saiba-mais" onclick="openLink('https://ibsec.com.br/10-tipos-mais-relevantes-de-ataques-cyber-com-orientacoes-para-ciberseguranca/?utm_source=chatgpt.com')">Saiba Mais</button>
+                    </div>
+
+                    <div class="card">
+                        <h3>Phishing</h3>
+                        <p><span>O que é:</span> Envio de mensagens falsas para roubar dados.</p>
+                        <p><span>Exemplo:</span> E-mail falso do banco pedindo confirmação de login.</p>
+                        <button class="saiba-mais" onclick="openLink('https://blog.algar.com.br/ciberataques-mais-comuns/?utm_source=chatgpt.com')">Saiba Mais</button>
+                    </div>
+
+                    <div class="card">
+                        <h3>Ransomware</h3>
+                        <p><span>O que é:</span> Malware que sequestra dados e exige resgate.</p>
+                        <p><span>Exemplo:</span> Arquivos criptografados com pedido de pagamento em criptomoedas.</p>
+                        <button class="saiba-mais" onclick="openLink('https://ibsec.com.br/10-tipos-mais-relevantes-de-ataques-cyber-com-orientacoes-para-ciberseguranca/?utm_source=chatgpt.com')">Saiba Mais</button>
+                    </div>
+                </div>
+
+                <div class="cards-carrossel">
+                    <div class="card">
+                        <h3>Ataque a APIs</h3>
+                        <p><span>O que é:</span> Exploração de falhas em interfaces de comunicação entre sistemas.</p>
+                        <p><span>Exemplo:</span> Acessar dados sem autenticação adequada.</p>
+                        <button class="saiba-mais" onclick="openLink('https://ibsec.com.br/10-tipos-mais-relevantes-de-ataques-cyber-com-orientacoes-para-ciberseguranca/?utm_source=chatgpt.com')">Saiba Mais</button>
+                    </div>
+
+                    <div class="card">
+                        <h3>Vulnerabilidades CVE</h3>
+                        <p><span>O que é:</span> Falhas conhecidas registradas publicamente.</p>
+                        <p><span>Exemplo:</span> Explorar uma falha não corrigida em um software antigo.</p>
+                        <button class="saiba-mais" onclick="openLink('https://microhard.com.br/dez-vulnerabilidades-ciberneticas-frequentes-2024/?utm_source=chatgpt.com')">Saiba Mais</button>
+                    </div>
+
+                    <div class="card">
+                        <h3>Exploits Automatizados</h3>
+                        <p><span>O que é:</span> Scripts que exploram falhas automaticamente.</p>
+                        <p><span>Exemplo:</span> Ferramenta que invade vários sistemas vulneráveis em sequência.</p>
+                        <button class="saiba-mais" onclick="openLink('https://pt.wikipedia.org/wiki/Exploit_(seguran%C3%A7a_de_computadores)?utm_source=chatgpt.com')">Saiba Mais</button>
+                    </div>
+                </div>
+
+                <div class="button-carrossel">
+                    <button class="button select"></button>
+                    <button class="button"></button>
+                    <button class="button"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hacking-tools">
+        <div class="title-section">
+            <h1>Ferramentas Utilizadas</h1>
+        </div>
+
+        <div class="grid-buttons">
+            <button class="tool" data-id="1">Nmap</button>
+            <button class="tool" data-id="2">Burp Suite</button>
+            <button class="tool" data-id="3">Metasploit</button>
+            <button class="tool" data-id="4">Kali Linux</button>
+            <button class="tool" data-id="5">Wireshark</button>
+            <button class="tool" data-id="6">Hydra</button>
+        </div>
+
+        <div class="popup-tool" id="popup-tool">
+            <div class="content-tool">
+                <span class="close">&times;</span>
+                <img src="" alt="" id="image" height="342.38">
+                <div class="information">
+                    <h2 id="title-tool"></h2>
+                    <span>Para que serve:</span>
+                    <p id="service"></p>
+                    <span>Como ajuda no ataque:</span>
+                    <p id="assists-attack"></p>
+                    <span>Medidas de defesa:</span>
+                    <p id="defense-measures"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="defense-system">
+        <div class="titulo-section">
+            <h1>Protegendo um Sistema</h1>
+        </div>
+        <div class="cards">
+            <p><span class="title-card">UPDATES</span> <span class="text">• Manter sistemas e softwares atualizados corrige falhas de segurança conhecidas. <br> • Reduz as chances de exploração por atacantes.</span></p>
+            <p><span class="title-card">MFA</span> <span class="text">• O MFA adiciona uma camada extra de proteção além da senha. <br> • Mesmo que a senha seja descoberta, o acesso ainda é bloqueado.</span></p>
+            <p><span class="title-card">FIREWALLS</span> <span class="text">• Firewalls controlam o tráfego de entrada e saída da rede. <br> • Impedindo acessos não autorizados.</span></p>
+            <p><span class="title-card">SENHAS</span> <span class="text">• Senhas fortes utilizam letras, números e símbolos combinados. <br> • Isso dificulta ataques de força bruta.</span></p>
+            <p><span class="title-card">CRIPTOGRAFIA</span> <span class="text">• A criptografia protege os dados, tornando-os ilegíveis para terceiros. <br> • Ela é essencial para informações sensíveis.</span></p>
+            <p><span class="title-card">PORTAS ABERTAS</span> <span class="text">• Manter apenas portas necessárias abertas reduz a superfície de ataque. <br> • Isso dificulta a identificação de serviços vulneráveis.</span></p>
+            <p><span class="title-card">VALIDAÇÕES</span> <span class="text">• As validações no back-end verificam se os dados enviados são seguros. <br> • Elas evitam a execução de códigos maliciosos.</span></p>
+            <p><span class="title-card">PREPARED STATEMENTS</span> <span class="text">• Prepared Statements separam comandos SQL dos dados do usuário. <br> • Isso impede ataques de SQL Injection.</span></p>
+            <p><span class="title-card">BACKUP</span> <span class="text">• Backups permitem recuperar dados em caso de falhas ou ataques. <br> • Eles reduzem prejuízos causados por ransomware.</span></p>
+            <p><span class="title-card">POLÍTICAS DE ACESSO</span> <span class="text">• Políticas de acesso definem permissões adequadas para cada usuário. <br> • Isso evita acessos indevidos aos sistemas.</span>/p>
+        </div>
+    </section>
+
+    <section class="real-case">
+        <div class="title-section">
+            <h1>Um Exemplo Real</h1>
+        </div>
+
+        <div class="case">
+            <div class="text">
+                <h3>Vazamento da Equifax (2017)</h3>
+                <p>Em 2017, a Equifax, uma das maiores agências de crédito dos Estados Unidos, foi vítima de um dos maiores vazamentos de dados da história da internet. O ataque resultou na exposição de informações pessoais extremamente sensíveis de aproximadamente 147 milhões de pessoas, incluindo nomes completos, números de seguridade social, datas de nascimento, endereços e, em alguns casos, dados de cartões de crédito. O incidente ganhou grande repercussão mundial, levantando preocupações sobre a forma como grandes empresas armazenam e protegem dados de seus usuários.</p>
+                <p>A invasão ocorreu devido à exploração de uma vulnerabilidade conhecida no framework Apache Struts, utilizado pela empresa em seus sistemas web. Essa falha já possuía correção disponível, porém a Equifax não aplicou a atualização de segurança a tempo, deixando seus servidores expostos. Os invasores conseguiram acessar os sistemas internos por um longo período sem serem detectados, o que ampliou ainda mais a quantidade de dados comprometidos.</p>
+                <p>O impacto do ataque foi significativo tanto para os usuários quanto para a empresa. Milhões de pessoas ficaram vulneráveis a golpes de fraude e roubo de identidade, enquanto a Equifax enfrentou processos judiciais, multas milionárias e uma grave perda de credibilidade no mercado. O caso se tornou um exemplo clássico da importância da segurança da informação.</p>
+                <p>Especialistas afirmam que o vazamento poderia ter sido evitado com práticas básicas de cibersegurança, como a aplicação regular de atualizações, monitoramento constante de vulnerabilidades e políticas rigorosas de proteção de dados. O ataque à Equifax reforçou a necessidade de investimentos contínuos em segurança digital, principalmente por empresas que lidam com grandes volumes de informações sensíveis.</p>
+            </div>
+
+            <div class="image">
+                <img src="src/img/image-section-real-case.webp" alt="">
+            </div>
+         </div> 
+    </section>
+    <script src="src/js/script.js"></script>
+</body>
+</html>
